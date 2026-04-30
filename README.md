@@ -1,16 +1,77 @@
-# React + Vite
+# SkillForge - Modern LMS Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SkillForge is a premium Learning Management System (LMS) designed to provide a seamless and interactive learning experience for modern students.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Stunning UI/UX**: A modern, responsive design using Tailwind CSS with glassmorphism and gradient effects.
+- **User Authentication**: Secure and easy-to-use authentication powered by **Clerk**.
+- **Course Exploration**: Interactive course listings and detailed course pages.
+- **Faculty & About**: Dedicated sections for faculty members and the mission of the platform.
+- **Lottie Animations**: Engaging visual feedback with high-quality Lottie animations.
+- **Responsive Layout**: Fully optimized for All devices - Mobile, Tablet, and Desktop.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: [React 19](https://react.dev/)
+- **Build Tool**: [Vite 7](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Authentication**: [Clerk](https://clerk.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Animations**: [Lottie](https://lottiefiles.com/)
 
-## Expanding the ESLint configuration
+## 🏁 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- **Node.js**: v18 or higher
+- **npm**: v9 or higher
+
+### Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. **Navigate to the frontend folder**:
+   ```bash
+   cd frontend
+   ```
+
+3. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+4. **Environment Setup**:
+   Create a `.env` file in the `frontend` directory and add your Clerk credentials:
+   ```env
+   VITE_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
+   ```
+
+5. **Start Development Server**:
+   ```bash
+   npm run dev
+   ```
+
+## 📂 Folder Structure
+
+- `frontend/src/components`: Contains all UI components like Navbar, Footer, and Page sections.
+- `frontend/src/assets`: Contains images, global styles, and dummy data files for content.
+- `frontend/src/pages`: Main page components.
+- `frontend/public`: Static assets like the site logo and favicon.
+
+## 📜 Available Scripts
+
+- `npm run dev`: Runs the app in development mode.
+- `npm run build`: Builds the app for production.
+- `npm run preview`: Previews the production build locally.
+- `npm run lint`: Lints the source code.
+
+## 👤 Credits
+
+Developed by **Digital Services**.
+
+---
+© 2026 SkillForge LMS. All rights reserved.
